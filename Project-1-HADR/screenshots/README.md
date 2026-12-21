@@ -1,19 +1,25 @@
 # Project Screenshots
 
-This folder contains screenshots demonstrating the actual implementation of the AWS Moodle LMS project.
+This folder contains screenshots demonstrating the actual implementation of the High Availability Moodle LMS on AWS.
 
-Planned screenshots:
+## Screenshots Included
 
-- Moodle LMS Website
-- AWS VPC and Subnets
-- EC2 Instances
-- Auto Scaling Group
-- Application Load Balancer
-- Amazon RDS
-- Amazon EFS
-- Amazon ElastiCache
+- Moodle LMS login, dashboard and course pages
+- VPC, subnets and route tables
+- Internet Gateway and NAT Gateway
+- Application Load Balancer and Target Group
+- Auto Scaling Group and EC2 instances across two Availability Zones
+- Launch Template
+- Amazon EFS and mount targets
+- Amazon RDS for MySQL
+- Amazon ElastiCache for Valkey
+- Security Groups and IAM roles
 - AWS Secrets Manager
-- Amazon CloudFront
-- Route 53 DNS Configuration
-- AWS CodePipeline Execution
-- AWS CodeBuild Execution
+- ACM certificates
+- Route 53 DNS configuration
+- Amazon CloudFront distribution
+- AWS CodeCommit repository
+- AWS CodeBuild execution
+- AWS CodePipeline execution
+
+All screenshots represent the project's actual implementation.
